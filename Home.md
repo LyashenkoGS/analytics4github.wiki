@@ -1,5 +1,2 @@
-Welcome to the analytics4github wiki!
-
-Main Documentation is here.
-Todo: copy to GitHub wiki
-[Confluence](https://dream-team.atlassian.net/wiki/pages/viewpage.action?pageId=2555913)
+Development notes for collaborators are on a Confluence and are closed for non-contributors. Reach one of active contributors to acquire access.
+[Confluence](https://dream-team.atlassian.net/wiki/spaces/UAW/pages)
